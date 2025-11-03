@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(187, 255, 244);
+    color: rgb(41, 133, 139);
+    text-align: center;
+    font-family: cursive;
+    width: 100vw;
+    font-size: 30px;
+    margin: 0;
+}
+
+img{
+    border-radius: 15px;
+    border: rgb(79, 114, 179);
+}
+img:hover{
+    transform: translate(5px, -5px)
+
+}
+section{
+    margin-top: 25px;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    overflow: auto;
+}
